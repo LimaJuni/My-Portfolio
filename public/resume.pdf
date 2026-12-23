@@ -1,0 +1,70 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 3736 >>
+stream
+BT /F2 22 Tf 50 770 Td (Ewear Lima Augustine tah Junior) Tj ET
+BT /F1 11 Tf 50 750 Td (Software Engineer  |  DevOps Engineer  |  AI Engineer) Tj ET
+BT /F1 9.5 Tf 50 734 Td (Yaounde, Cameroon   |   tahjunior028@gmail.com   |   github.com/LimaJuni   |   linkedin.com/in/ewear-lima-junior) Tj ET
+0.2 0.25 0.35 RG 0.8 w 50 720 m 562 720 l S
+BT /F2 12 Tf 50 696 Td (PROFESSIONAL SUMMARY) Tj ET
+BT /F1 9.8 Tf 50 678 Td (Software Engineer specializing in DevOps engineering, AI integration, and full-stack application development.) Tj ET
+BT /F1 9.8 Tf 50 664 Td (Passionate about designing, building, deploying, and maintaining modern scalable software solutions. Experienced) Tj ET
+BT /F1 9.8 Tf 50 650 Td (with cloud infrastructure, backend systems, databases, containerization, automation, and AI-powered apps.) Tj ET
+BT /F2 12 Tf 50 620 Td (FEATURED PROJECTS) Tj ET
+BT /F2 10.5 Tf 50 600 Td (TchOn  -  AI-Powered Educational Document Generation Platform) Tj ET
+BT /F1 9.5 Tf 62 585 Td (AI platform generating structured lesson plans, quizzes, rubrics, and study guides for educators.) Tj ET
+BT /F1 9.2 Tf 62 571 Td (Focus: Next.js, TypeScript, AI/LLM pipelines, scalable backend APIs, PDF/document export.) Tj ET
+BT /F2 10.5 Tf 50 548 Td (EduCam  -  Cameroon-Focused GCE Examination Preparation Platform) Tj ET
+BT /F1 9.5 Tf 62 533 Td (EdTech exam-prep platform tailored for Cameroon GCE O/A-Level students with past papers & analytics.) Tj ET
+BT /F1 9.2 Tf 62 519 Td (Focus: Full-stack web architecture, progress tracking, mock simulators, student-first UX.) Tj ET
+BT /F2 10.5 Tf 50 496 Td (Algo Tutor  -  AI-Assisted Programming Education Platform) Tj ET
+BT /F1 9.5 Tf 62 481 Td (Interactive coding platform combining algorithm visualizations with step-by-step AI tutoring hints.) Tj ET
+BT /F1 9.2 Tf 62 467 Td (Focus: Python, data structures & algorithms, interactive visualizers, LLM-guided mentorship.) Tj ET
+BT /F2 10.5 Tf 50 444 Td (Cloud & DevOps Infrastructure Automation) Tj ET
+BT /F1 9.5 Tf 62 429 Td (Containerized deployments, CI/CD pipelines, monitoring dashboards, and resilient Linux server setups.) Tj ET
+BT /F1 9.2 Tf 62 415 Td (Focus: Docker, Kubernetes, Nginx, GitHub Actions, Linux, cloud orchestration.) Tj ET
+BT /F2 12 Tf 50 384 Td (EXPERIENCE & TEACHING) Tj ET
+BT /F2 10.5 Tf 50 364 Td (Software, DevOps & AI Engineer  |  Independent & Collaborative Projects) Tj ET
+BT /F1 9.5 Tf 62 349 Td (- Architected and deployed full-stack applications with AI integrations and automated CI/CD workflows.) Tj ET
+BT /F1 9.5 Tf 62 335 Td (- Managed cloud infrastructure, Docker containers, PostgreSQL/MongoDB databases, and Nginx reverse proxies.) Tj ET
+BT /F2 10.5 Tf 50 312 Td (Computer Science Educator & Technical Mentor  |  Yaounde, Cameroon) Tj ET
+BT /F1 9.5 Tf 62 297 Td (- Mentored students in programming fundamentals, algorithms, and GCE examination preparation.) Tj ET
+BT /F1 9.5 Tf 62 283 Td (- Built practical digital tools \(TchOn, EduCam, Algo Tutor\) to elevate learning outcomes.) Tj ET
+BT /F2 12 Tf 50 252 Td (CORE TECHNICAL SKILLS) Tj ET
+BT /F1 9.6 Tf 50 234 Td (Languages & Web:  TypeScript, JavaScript, Python, React, Next.js, Node.js, Tailwind CSS) Tj ET
+BT /F1 9.6 Tf 50 219 Td (Backend & Data:   PostgreSQL, MongoDB, REST APIs, FastAPI, Express, Redis) Tj ET
+BT /F1 9.6 Tf 50 204 Td (DevOps & Cloud:   Docker, Kubernetes, Linux, Git/GitHub Actions, Nginx, AWS, GCP, Cloudflare) Tj ET
+BT /F1 9.6 Tf 50 189 Td (AI & Automation:  LLM Integration, RAG Pipelines, Prompt Engineering, Educational AI Systems) Tj ET
+0.2 0.25 0.35 RG 0.8 w 50 110 m 562 110 l S
+BT /F1 8.5 Tf 50 94 Td (Starter portfolio resume generated from provided profile details. Replace public/resume.pdf with your latest CV anytime.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000004039 00000 n 
+0000004109 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4184
+%%EOF

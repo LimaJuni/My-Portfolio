@@ -1,0 +1,7 @@
+allowBuilds:
+  '@parcel/watcher': true
+  '@swc/core': set this to true or false
+  sharp: true
+  unrs-resolver: true
+minimumReleaseAgeExclude:
+  - '@chibi3d/runtime@0.5.0'
