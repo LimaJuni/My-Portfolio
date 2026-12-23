@@ -97,7 +97,7 @@ function ElasticCursor() {
   const pathname = usePathname();
   const isBlogPost = pathname.startsWith("/blogs/") && pathname !== "/blogs";
 
-  const { loadingPercent, isLoading } = usePreloader();
+  const { isLoading } = usePreloader();
   const isMobile = useMediaQuery("(max-width: 768px)");
 
   const jellyRef = useRef<HTMLDivElement>(null);
@@ -354,13 +354,14 @@ function ElasticCursor() {
     };
   }, [isMobile, isBlogPost]);
 
-  // Preloader uses the blob as a loading bar.
+  // Keep cursor hidden while preloading or before the pointer enters the viewport.
   useEffect(() => {
-    if (!jellyRef.current) return;
-    jellyRef.current.style.height = "2rem";
-    jellyRef.current.style.borderRadius = "1rem";
-    jellyRef.current.style.width = loadingPercent * 2 + "vw";
-  }, [loadingPercent]);
+    if (!jellyRef.current || !dotRef.current) return;
+    if (isLoading || !cursorMoved) {
+      jellyRef.current.style.opacity = "0";
+      dotRef.current.style.opacity = "0";
+    }
+  }, [isLoading, cursorMoved]);
 
   useTicker(render, isLoading || !cursorMoved || isMobile || isBlogPost);
   if (isMobile || isBlogPost) return null;
@@ -378,7 +379,8 @@ function ElasticCursor() {
           height: CURSOR_DIAMETER,
           borderRadius: CURSOR_DIAMETER / 2,
           boxSizing: "border-box",
-          zIndex: 100,
+          opacity: 0,
+          zIndex: 1050,
           backdropFilter: "invert(100%)",
         }}
       ></div>
@@ -388,7 +390,7 @@ function ElasticCursor() {
         style={{
           opacity: 0,
           backdropFilter: "invert(100%)",
-          zIndex: 101,
+          zIndex: 1051,
         }}
       ></div>
     </>

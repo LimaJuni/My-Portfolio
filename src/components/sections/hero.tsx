@@ -43,7 +43,7 @@ const HeroSection = () => {
         >
           <div className="flex flex-col">
             <div>
-              <Blur animate={!isLoading} delay={0.7}>
+              <Blur animate={!isLoading} delay={0.06}>
                 <p
                   className={cn(
                     "md:self-start mt-4 font-medium text-md text-slate-500 dark:text-zinc-400",
@@ -55,7 +55,7 @@ const HeroSection = () => {
                 </p>
               </Blur>
 
-              <Blur animate={!isLoading} delay={1}>
+              <Blur animate={!isLoading} delay={0.14}>
                 <Tooltip delayDuration={300}>
                   <TooltipTrigger asChild>
                     <h1
@@ -78,7 +78,7 @@ const HeroSection = () => {
                   </TooltipContent>
                 </Tooltip>
               </Blur>
-              <Blur animate={!isLoading} delay={1.2}>
+              <Blur animate={!isLoading} delay={0.22}>
                 <p
                   className={cn(
                     "md:self-start md:mt-4 font-medium text-sm sm:text-base md:text-lg text-slate-600 dark:text-zinc-300",
@@ -88,7 +88,7 @@ const HeroSection = () => {
                   {config.tagline}
                 </p>
               </Blur>
-              <Blur animate={!isLoading} delay={1.35}>
+              <Blur animate={!isLoading} delay={0.3}>
                 <p
                   className={cn(
                     "md:self-start mt-2 max-w-md text-xs sm:text-sm text-slate-500 dark:text-zinc-400",
@@ -101,7 +101,7 @@ const HeroSection = () => {
             </div>
             <div className="mt-8 flex flex-col gap-3 w-fit">
               <Link href={"/resume"} className="flex-1">
-                <Box animate={!isLoading} delay={2}>
+                <Box animate={!isLoading} delay={0.38}>
                   <Button className="flex items-center gap-2 w-full">
                     <File size={20} />
                     <p>View Resume</p>

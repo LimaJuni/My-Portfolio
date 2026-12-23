@@ -9,7 +9,7 @@ const links: Link[] = [
   {
     title: "About",
     href: "/about",
-    thumbnail: "/assets/nav-link-previews/about.png",
+    thumbnail: "/gallery/02-tchon-ai-platform.jpg",
   },
   {
     title: "Skills",
@@ -34,7 +34,7 @@ const links: Link[] = [
   {
     title: "Resume",
     href: "/resume",
-    thumbnail: "/assets/nav-link-previews/blog.png",
+    thumbnail: "/gallery/06-systems-architecture.svg",
   },
   {
     title: "Contact",

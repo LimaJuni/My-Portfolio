@@ -4,6 +4,7 @@ import { usePathname } from "next/navigation";
 import Header from "@/components/header/header";
 import Footer from "@/components/footer/footer";
 import AppOverlays from "@/components/app-overlays";
+import PageTransition from "@/components/page-transition";
 
 /**
  * Wraps the app shell. The `/components*` showcase routes are rendered
@@ -25,7 +26,7 @@ export default function SiteFrame({
   return (
     <>
       <Header githubStars={githubStars} />
-      {children}
+      <PageTransition>{children}</PageTransition>
       <Footer />
       <AppOverlays />
     </>

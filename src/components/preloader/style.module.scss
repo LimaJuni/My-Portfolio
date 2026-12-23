@@ -1,30 +1,72 @@
 .introduction {
+  position: fixed;
+  inset: 0;
   height: 100dvh;
   width: 100dvw;
   display: flex;
-  align-items: flex-end;
-  justify-content: flex-end;
-  padding-inline: 60px;
-  padding-bottom: 30px;
-  position: fixed;
-  z-index: 99;
-  // TODO: Add a better color instead of just the background to make it pop more
+  align-items: center;
+  justify-content: center;
+  z-index: 1200;
   background-color: hsl(var(--background));
-  svg {
-    position: absolute;
-    top: 0;
-    width: 100%;
-    height: calc(100% + 300px);
-    path {
-      fill: hsl(var(--background));
-    }
-  }
-  p {
-    display: flex;
-    color: hsl(var(--foreground));
-    font-size: 72px;
-    align-items: center;
-    position: absolute;
-    z-index: 1;
-  }
+  overflow: hidden;
+  pointer-events: auto;
+}
+
+.ambient {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    60% 45% at 50% 48%,
+    hsl(var(--foreground) / 0.045) 0%,
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+.center {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.1rem;
+  padding: 0 1.5rem;
+}
+
+.wordmarkMask {
+  overflow: hidden;
+  padding: 0.15rem 0;
+}
+
+.wordmark {
+  display: block;
+  color: hsl(var(--foreground));
+  font-size: clamp(1.35rem, 2.8vw, 2.1rem);
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+.track {
+  width: clamp(120px, 18vw, 180px);
+  height: 1.5px;
+  border-radius: 9999px;
+  background-color: hsl(var(--foreground) / 0.14);
+  overflow: hidden;
+}
+
+.bar {
+  width: 100%;
+  height: 100%;
+  transform-origin: left center;
+  background-color: hsl(var(--foreground));
+  border-radius: 9999px;
+}
+
+.caption {
+  font-size: 0.68rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: hsl(var(--muted-foreground));
 }
