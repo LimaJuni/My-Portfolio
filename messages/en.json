@@ -70,7 +70,7 @@
             "scope": "Focusing on predictive models, optimized data processing, and RAG pipelines designed for production environments and measurable performance.",
             "bridging": "Bridging labs and live systems.",
             "integration": "Beyond models, I architect full-stack ecosystems: secure backends, robust data architectures, and scalable pipelines.",
-            "signature": "Azril",
+            "signature": "Lima Junior",
             "role": "AI, Data & Software Engineer",
             "aboutMe": "About Me",
             "scroll": "Scroll to Explore",
@@ -351,23 +351,23 @@
         "faqData": [
             {
                 "q": "What is your main area of expertise?",
-                "a": "I am Ewear Lima Augustine tah Junior, a Software, DevOps, and AI Engineer based in Yaoundé, Cameroon. I specialize in full-stack development (Next.js, TypeScript, Node.js, Python), cloud infrastructure automation, and AI-powered educational platforms like TchOn, EduCam, and Algo Tutor."
+                "a": "I am Lima Junior, a Software, DevOps, and AI Engineer based in Yaoundé, Cameroon. I specialize in full-stack development (Next.js, React, TypeScript, Node.js, Python), cloud & DevOps automation (Docker, CI/CD, Linux, Nginx), and AI-powered educational platforms like TchOn, EduCam, and Algo Tutor."
             },
             {
-                "q": "Are you available for research or freelance collaborations?",
-                "a": "Absolutely. I am always open to software engineering collaborations, DevOps/infrastructure consulting, AI product development, and educational technology partnerships."
+                "q": "Are you available for freelance, consulting, or collaborations?",
+                "a": "Absolutely. I am open to full-stack software engineering roles, DevOps & cloud infrastructure consulting, AI integration projects, and EdTech collaborations—both locally in Cameroon and remotely worldwide."
             },
             {
                 "q": "What is your typical tech stack for production?",
-                "a": "For AI projects, I primarily use Python with TensorFlow, PyTorch, and YOLO. For web applications, my go-to is the T3-style stack: Next.js, TypeScript, and Tailwind CSS, often integrated with AI Agents or Smart Contracts where appropriate."
+                "a": "For web and backend systems, I work with Next.js, React, TypeScript, Tailwind CSS, Node.js, Python, PostgreSQL, and MongoDB. For DevOps and deployment, I rely on Docker, Linux servers, Nginx reverse proxies, GitHub Actions CI/CD, and cloud observability. For AI features, I integrate LLMs and intelligent automation pipelines tailored to real user workflows."
             },
             {
-                "q": "Do you have experience with enterprise or lab projects?",
-                "a": "Yes, I've served as a System Analyst and AI Developer in various research-driven environments. I've architected everything from AIoT platforms and attack detection systems to student practicum modules for global audiences."
+                "q": "What kind of real-world projects have you built?",
+                "a": "I've built and deployed production platforms across AI, EdTech, and infrastructure—including TchOn (an AI-powered educational document generator for teachers), EduCam (a Cameroon GCE O-Level & A-Level exam prep platform), Algo Tutor (an AI-assisted algorithm and programming tutor), and CloudCore Infrastructure (containerized multi-service DevOps deployments)."
             },
             {
-                "q": "How can we start a partnership or project?",
-                "a": "The most efficient way is to use the contact form above or reach out directly via email at azril4974@gmail.com. I'm usually able to respond within 24 hours to discuss how my technical skill set can add value to your initiatives."
+                "q": "How can we start a project or partnership?",
+                "a": "The fastest way is to send a message using the contact form above or email me directly at tahjunior028@gmail.com. You can also connect with me on LinkedIn or GitHub (@LimaJuni). I typically respond within 24 hours to discuss how we can work together."
             }
         ]
     },
@@ -497,7 +497,7 @@
     },
     "chatbot": {
         "title": "AI Assistant",
-        "subtitle": "Ask me about Azril",
+        "subtitle": "Ask me about Lima Junior",
         "placeholder": "Type a message...",
         "greeting": "Hi! I'm an AI assistant for **{name}**. 👋\n\nI can answer questions about:\n- Skills & technical expertise\n- Projects and work\n- Experience\n- Education\n- And more!\n\nAnything you'd like to ask?",
         "suggestions": [

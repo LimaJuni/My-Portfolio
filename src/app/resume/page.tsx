@@ -5,6 +5,7 @@ import { motion } from 'framer-motion';
 import { ArrowLeft, Download, ExternalLink, Loader2 } from 'lucide-react';
 import Link from 'next/link';
 import { usePerformance } from '@/hooks/usePerformance';
+import { portfolioData } from '@/data/portfolio';
 
 const PdfViewer = dynamic(
     () => import('@/components/ui/pdf-viewer').then((mod) => mod.PdfViewer),
@@ -41,10 +42,14 @@ export default function ResumePage() {
                     <span>Back to Portfolio</span>
                 </Link>
 
+                <h1 className="font-display text-sm sm:text-base font-semibold tracking-tight text-foreground text-center">
+                    {portfolioData.personal.fullName}
+                </h1>
+
                 <div className="flex items-center gap-3">
                     <a
                         href={resumeUrl}
-                        download="Ewear_Lima_Junior_Resume.pdf"
+                        download="Ewear_Lima_Augustine_tah_Junior_Resume.pdf"
                         className="flex items-center gap-2 px-5 py-2.5 rounded-full bg-primary text-primary-foreground font-medium hover:opacity-90 transition-all active:scale-95 shadow-sm"
                     >
                         <Download className="w-4 h-4" />

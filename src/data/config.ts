@@ -1,13 +1,13 @@
 const config = {
-  title: "Ewear Lima Augustine tah Junior | Software, DevOps & AI Engineer",
+  title: "Lima Junior | Software, DevOps & AI Engineer",
   description: {
-    long: "Ewear Lima Augustine tah Junior — Software Engineer, DevOps Engineer, and AI Engineer based in Yaoundé, Cameroon. Building intelligent software, automating infrastructure, and developing scalable digital solutions including TchOn, EduCam, and Algo Tutor.",
+    long: "Lima Junior — Software Engineer, DevOps Engineer, and AI Engineer based in Yaoundé, Cameroon. Building intelligent software, automating infrastructure, and developing scalable digital solutions including TchOn, EduCam, and Algo Tutor.",
     short:
       "Building intelligent software, automating infrastructure, and developing scalable digital solutions.",
   },
   keywords: [
+    "Lima Junior",
     "Ewear Lima Augustine tah Junior",
-    "Ewear Lima Junior",
     "LimaJuni",
     "portfolio",
     "Software Engineer",
@@ -27,8 +27,9 @@ const config = {
     "Three.js",
     "GSAP",
   ],
-  author: "Ewear Lima Augustine tah Junior",
-  displayName: "Ewear Lima",
+  author: "Lima Junior",
+  fullName: "Ewear Lima Augustine tah Junior",
+  displayName: "Lima Junior",
   // hero line; reused as Person.description + llms.txt summary
   tagline: "Software Engineer | DevOps Engineer | AI Engineer",
   subtagline:

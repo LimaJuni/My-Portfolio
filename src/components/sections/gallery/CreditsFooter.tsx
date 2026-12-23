@@ -11,7 +11,7 @@ export default function CreditsFooter() {
     const credits = [
         {
             role: "Directed By",
-            name: "Ewear Lima Junior"
+            name: "Lima Junior"
         },
         {
             role: "Visual Engineering",

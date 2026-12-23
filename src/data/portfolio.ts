@@ -2,8 +2,9 @@ import { Achievement } from "@/types";
 
 export const portfolioData = {
   personal: {
-    name: "Ewear Lima Augustine tah Junior",
-    shortName: "Ewear Lima Junior",
+    name: "Lima Junior",
+    fullName: "Ewear Lima Augustine tah Junior",
+    shortName: "Lima Junior",
     title: "Software Engineer | DevOps Engineer | AI Engineer",
     tagline:
       "Building intelligent software, automating infrastructure, and developing scalable digital solutions.",

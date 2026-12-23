@@ -65,9 +65,9 @@ const HeroSection = () => {
                         "cursor-default text-edge-outline font-display "
                       )}
                     >
-                      Ewear
+                      Lima
                       <br className="md:block" />
-                      Lima Jr.
+                      Junior
                     </h1>
                   </TooltipTrigger>
                   <TooltipContent
